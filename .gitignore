@@ -1,0 +1,25 @@
+# .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# SQLite databases (runtime data, not source code)
+*.db
+*.db-shm
+*.db-wal
+
+# Node / React
+node_modules/
+build/
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
