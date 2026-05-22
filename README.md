@@ -1,4 +1,4 @@
-# ITRI615 Project 4 – University Student Portal
+# Project 4 – University Student Portal
 
 ## Stack
 - **Backend**: C# .NET 9 (3 services)
